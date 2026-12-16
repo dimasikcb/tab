@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/bracketview.tsx","./src/components/celebrationoverlay.tsx","./src/components/matchcard.tsx","./src/components/tournamentinfo.tsx","./src/hooks/usetournamentsocket.ts","./src/pages/adminpage.tsx","./src/pages/homepage.tsx","./src/pages/tournamentpage.tsx"],"version":"5.9.3"}
